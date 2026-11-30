@@ -1,0 +1,19 @@
+import { useReducer ,useState} from "react";
+
+function reducer(state: any,action: { type: string; payload: any; }){
+if(action.type==="add"){
+    return [...state,action.payload]
+}
+return state
+}
+function App(){
+
+    const[todo,dispatch]=useReducer(reducer,[])
+    const [task,setTask]=useState("")
+    return(
+        <div>
+        <input />
+        </div>
+    )
+}
+export default App
